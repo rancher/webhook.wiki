@@ -17,7 +17,7 @@
 5. Wait for CI pipeline started by the new tag to complete.
     - This will create a new release and artifacts needed for the next steps https://github.com/rancher/webhook/releases/tag/v0.3.5-rc3
 
-### Create a new Chart for the new tag
+## Create a new Chart for the new tag
 1. Checkout the dev branch for the desired charts line on your local fork.
    - For this example, we are on (https://github.com/rancher/charts/tree/dev-v2.7)
 2. Create a new branch for your changes.
