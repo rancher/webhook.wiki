@@ -1,7 +1,7 @@
 # Cutting a new Webhook RC
 1. Determine the next RC for the desired line. <br>
     - If the last tag was `v0.3.5-rc2`, then the next tag will be `v0.3.5-rc3`
-    - If the last tag was a `v0.3.3` with no RC, then ask one of the code owners of rancher-webhook which tag to use.<br><br>
+    - If the last tag was a release with no RC `v0.3.3`, then ask one of the code owners of rancher-webhook which tag to use.<br><br>
 
    |  Rancher Version | Webhook Branch |
    |------------------|-----------------|
@@ -23,14 +23,15 @@
 2. Create a new branch for your changes.
     - `git checkout -b bump-rancher-webhook-v0.3.5-rc3`
 4. In the charts, the branch update `release.yaml` and `package.yaml` with the new RC and commit your changes.
+   - If this is the first RC, also bump the chart version. and add a new item for rancher-webhook in `release.yaml`
    - commit package.yaml and release.yaml and package message=“Bump Rancher-webhook to v0.3.2-rc5”
    - https://github.com/rancher/charts/pull/2605/commits/ed82e962e51a69a53d0afbabeed3aaa2ae657f80
 5. Run Make Charts and commit your changes.
-   -  export PACKAGE=rancher-webhook && make charts
+   -  `export PACKAGE=rancher-webhook && make charts`
    -  commit changes in (assets folder/charts folder) message=“Make Charts”
    -  https://github.com/rancher/charts/pull/2605/commits/121b8d1ca8ba0260cf015d0dafc468a917d194e0
-5. Run Make Remove and commit your changes.
-   -  export CHART=rancher-webhook && export VERSION=2.0.3+up0.3.3-rc4 && make remove
+5. (If the previous version was also an RC) Run Make Remove and commit your changes.
+   -  `export CHART=rancher-webhook && export VERSION=2.0.3+up0.3.3-rc4 && make remove`
    -  https://github.com/rancher/charts/pull/2605/commits/0d8b1a705bd50775f68dcd6fb6d236a2bc2c4bce
 6. Open a new PR for your new branch in rancher/charts
    - https://github.com/rancher/charts/pull/2605/
