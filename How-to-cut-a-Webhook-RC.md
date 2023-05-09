@@ -38,5 +38,5 @@
    - assign one member of Team 1 as a reviewer.
 
 7. Update Rancher/Rancher to use the new webhook version
- - Open PR in rancher/rancher to update `CATTLE_MIN_WEBHOOK_VERSION` in package/Dockerfile
+ - Open PR in rancher/rancher to update `CATTLE_RANCHER_WEBHOOK_MIN_VERSION` in package/Dockerfile
  - https://github.com/rancher/rancher/pull/41410/commits
