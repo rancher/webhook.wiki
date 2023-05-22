@@ -30,9 +30,6 @@
    -  `export PACKAGE=rancher-webhook && make charts`
    -  commit changes in (assets folder/charts folder) message=“Make Charts”
    -  https://github.com/rancher/charts/pull/2605/commits/121b8d1ca8ba0260cf015d0dafc468a917d194e0
-5. (If the previous version was also an RC) Run Make Remove (to remove files created for the previous RC) and commit your changes.
-   -  `export CHART=rancher-webhook && export VERSION=2.0.3+up0.3.3-rc4 && make remove`
-   -  https://github.com/rancher/charts/pull/2605/commits/0d8b1a705bd50775f68dcd6fb6d236a2bc2c4bce
 6. Open a new PR for your new branch in rancher/charts
    - https://github.com/rancher/charts/pull/2605/
    - assign one member of Team 1 as a reviewer.
