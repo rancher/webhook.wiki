@@ -39,5 +39,5 @@
    - https://github.com/rancher/charts/pull/2605/
    - assign one member of Team 1 as a reviewer.
 7. Update Rancher/Rancher to use the new webhook version
-   - Open PR in rancher/rancher to update `CATTLE_RANCHER_WEBHOOK_VERSION` in package/Dockerfile
+   - Open PR in rancher/rancher to update `CATTLE_RANCHER_WEBHOOK_VERSION` in package/Dockerfile and in package/Dockerfile.agent
    - https://github.com/rancher/rancher/commit/7239777c7f4ec9fce038bd36907be6d7131bf40b
